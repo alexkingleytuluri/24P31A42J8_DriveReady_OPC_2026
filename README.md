@@ -12,7 +12,7 @@
 
 This repository documents my daily learning, practical implementations and project development during the One Person Company – AI Agents Workshop.
 
-Throughout the workshop, I am building an AI-powered business assistant for **Sweet Crumbs Home Bakery**, learning how to use Large Language Models, prompt engineering, Python, LangChain, AI agents, memory systems and Retrieval-Augmented Generation (RAG).
+Throughout the workshop, I am building an AI-powered business assistant for **Sweet Crumbs Home Bakery**, learning how to use Large Language Models, prompt engineering, Python, LangChain, AI agents, memory systems, Retrieval-Augmented Generation (RAG) and multi-agent workflows.
 
 Each day's folder contains the practical implementation, documentation and learning outcomes.
 
@@ -25,7 +25,7 @@ Each day's folder contains the practical implementation, documentation and learn
 | Day 3 | Your First Agent – LangChain | Completed |
 | Day 4 | Tools, Structured Output and Google Sheets | Completed |
 | Day 5 | Memory and Retrieval-Augmented Generation (RAG) | Completed |
-| Day 6 | Upcoming Workshop Session | Pending |
+| Day 6 | Workflows, Planning and LangGraph | Completed |
 | Day 7 | Upcoming Workshop Session | Pending |
 | Day 8 | Upcoming Workshop Session | Pending |
 | Day 9 | Upcoming Workshop Session | Pending |
@@ -60,6 +60,10 @@ Each day's folder contains the practical implementation, documentation and learn
 │   ├── Day5_Memory_and_RAG.ipynb
 │   └── README.md
 │
+├── Day-06-Workflows-Planning-and-LangGraph/
+│   ├── Day6_Workflows_Planning_and_LangGraph.ipynb
+│   └── README.md
+│
 └── README.md
 ```
 
@@ -91,7 +95,10 @@ Each day's folder contains the practical implementation, documentation and learn
 - Integrate AI applications with external services.
 - Understand embeddings, vector databases and semantic search.
 - Implement Retrieval-Augmented Generation (RAG).
-- Develop practical AI solutions for business workflows.
+- Understand the difference between workflows and autonomous agents.
+- Build structured workflows using LangGraph.
+- Work with graph state, nodes, edges and conditional routing.
+- Integrate specialised AI agents into a common workflow.
 
 ## Business Use Case
 
@@ -112,14 +119,21 @@ The practical implementations developed so far include:
 - FAQ knowledge base creation and storage using ChromaDB.
 - Semantic search and document retrieval.
 - RAG-powered FAQ search tool integrated into the bakery AI agent.
+- Understanding workflows, planning techniques and agent-based task execution.
+- Building a LangGraph workflow with state management, nodes and conditional edges.
+- Creating specialised FAQ and Order Agents.
+- Integrating specialised agents into a common bakery assistant workflow.
+- Exploring graph visualisation and streaming execution.
 
 **Note:** Some FAQ policies used for the Day 5 RAG implementation are practice data from the workshop tutorial and are not all verified real-world policies of Sweet Crumbs Home Bakery.
+
+The Day 6 workflow currently receives the customer intent as an input; automatic intent classification is a potential future improvement.
 
 ## Progress
 
 This repository is being updated regularly with daily workshop implementations, source code, documentation and learning outcomes.
 
-**Current Progress: 5 out of 12 days completed.**
+**Current Progress: 6 out of 12 days completed.**
 
 ---
 
