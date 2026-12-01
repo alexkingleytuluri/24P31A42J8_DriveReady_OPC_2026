@@ -26,7 +26,7 @@ Each day's folder contains the practical implementation, documentation and learn
 | Day 4 | Tools, Structured Output and Google Sheets | Completed |
 | Day 5 | Memory and Retrieval-Augmented Generation (RAG) | Completed |
 | Day 6 | Workflows, Planning and LangGraph | Completed |
-| Day 7 | Upcoming Workshop Session | Pending |
+| Day 7 | VS Code, Hand-offs and Owner Approval | Completed |
 | Day 8 | Upcoming Workshop Session | Pending |
 | Day 9 | Upcoming Workshop Session | Pending |
 | Day 10 | Upcoming Workshop Session | Pending |
@@ -64,6 +64,16 @@ Each day's folder contains the practical implementation, documentation and learn
 │   ├── Day6_Workflows_Planning_and_LangGraph.ipynb
 │   └── README.md
 │
+├── Day-07-VS-Code-Hand-offs-and-Owner-Approval/
+│   ├── app.py
+│   ├── graph.py
+│   ├── tools.py
+│   ├── requirements.txt
+│   ├── .gitignore
+│   ├── README.md
+│   └── data/
+│       └── .gitkeep
+│
 └── README.md
 ```
 
@@ -71,6 +81,7 @@ Each day's folder contains the practical implementation, documentation and learn
 
 - Python
 - Google Colab
+- Visual Studio Code
 - Groq API
 - Large Language Models (LLMs)
 - Prompt Engineering
@@ -82,6 +93,8 @@ Each day's folder contains the practical implementation, documentation and learn
 - Retrieval-Augmented Generation (RAG)
 - Google Sheets
 - gspread
+- Python CSV module
+- Environment Variables and python-dotenv
 - Git and GitHub
 
 ## Learning Goals
@@ -99,6 +112,12 @@ Each day's folder contains the practical implementation, documentation and learn
 - Build structured workflows using LangGraph.
 - Work with graph state, nodes, edges and conditional routing.
 - Integrate specialised AI agents into a common workflow.
+- Develop local AI applications using VS Code.
+- Implement human-in-the-loop approval using LangGraph interrupts.
+- Resume paused workflows using `Command(resume=...)`.
+- Use checkpointing and unique thread IDs.
+- Perform controlled execution of business operations after human approval.
+- Save approved customer orders using CSV files.
 
 ## Business Use Case
 
@@ -124,16 +143,25 @@ The practical implementations developed so far include:
 - Creating specialised FAQ and Order Agents.
 - Integrating specialised agents into a common bakery assistant workflow.
 - Exploring graph visualisation and streaming execution.
+- Developing a local Python bakery order-management application in VS Code.
+- Extracting customer orders into structured Pydantic models.
+- Implementing owner approval using LangGraph `interrupt()`.
+- Resuming paused workflows using `Command(resume=...)`.
+- Separating Sales, Owner Approval, Operations and Decline responsibilities into workflow nodes.
+- Saving orders only after owner approval.
+- Testing approved orders, rejected orders, invalid menu items and duplicate-save behaviour.
 
 **Note:** Some FAQ policies used for the Day 5 RAG implementation are practice data from the workshop tutorial and are not all verified real-world policies of Sweet Crumbs Home Bakery.
 
 The Day 6 workflow currently receives the customer intent as an input; automatic intent classification is a potential future improvement.
 
+The Day 7 implementation is a workshop prototype. It uses in-memory checkpointing and local CSV storage. Structured-output tool calls may occasionally fail, and persistent checkpoint storage is a potential future improvement.
+
 ## Progress
 
 This repository is being updated regularly with daily workshop implementations, source code, documentation and learning outcomes.
 
-**Current Progress: 6 out of 12 days completed.**
+**Current Progress: 7 out of 12 days completed.**
 
 ---
 
