@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+team.log
+data/orders.csv
+data/chroma/
